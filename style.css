@@ -1,0 +1,51 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    display: grid;
+    justify-items: center;
+}
+
+table, th, td {
+    border: 2px solid black;
+    border-collapse: collapse;
+}
+
+td, th {
+    padding: 10px;
+    text-align: center;
+}
+
+.add-btn {
+    margin-top: 20px;
+    font-size: medium;
+    font-weight: bold;
+    justify-self: center;
+    border-radius: 5px;
+    border: 1px solid gray;
+    background-color: lightgrey;
+    padding: 5px 20px 5px 20px;
+    box-shadow: 0 4px 8px gray;
+}
+
+.add-btn:active {
+    transform: translateY(4px);
+}
+
+form {
+    display: grid;
+    grid-template-rows: repeat(5, 1fr);
+}
+
+.s-btn {
+    margin-top: 10px;
+    width: 60px;
+    justify-self: center;
+}
+
+dialog .c-btn {
+    margin-top: 10px;
+    width: 50px;
+    justify-self: center;
+}
